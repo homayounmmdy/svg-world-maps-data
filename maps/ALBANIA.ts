@@ -90,6 +90,7 @@
 const ALBANIA = {
     name: "Albania",
     code: "AL",
+    capitals: [{ name: "Tiranë", x: "416.4", y: "466" }],
     viewBox: "0 0 1000 1000",
     states: [
         {
